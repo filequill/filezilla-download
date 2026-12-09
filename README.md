@@ -1,5 +1,9 @@
 # FileZilla 3.72.1 Download for Windows 10/11 — FTP, SFTP and FTPS Client
 
+![version](https://img.shields.io/badge/version-3.72.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-12.6_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 FileZilla Client moves files over FTP, FTPS and SFTP from one window with a two-pane layout: local tree on the left, remote tree on the right, transfer queue at the bottom. It handles implicit and explicit TLS, SSH key authentication, SOCKS and HTTP proxies, and keeps directory listings usable on servers that return broken encodings. The Windows build is a single installer with an optional shell extension.
 
 The three protocols in the title are not interchangeable, and most setup mistakes come from mixing them up. Plain FTP sends commands and file data without encryption, with the control channel on TCP 21. FTPS keeps the FTP command set but wraps it in TLS, either explicitly after an `AUTH TLS` command on port 21 or implicitly from the first byte on port 990. SFTP is a different protocol that runs inside an SSH session on port 22, so it needs a shell account on the host rather than an FTP service. Each saved site stores its own protocol, port, credentials, encoding and proxy choice, which is why one broken entry rarely affects the others.
@@ -52,7 +56,7 @@ A mismatch means the download was altered on the way in; fetch the installer aga
 4. Silent install: `FileZilla_3.72.1_win64_setup.exe /S` (add `/user=all` for a machine-wide install).
 5. The NSIS installer also accepts `/D=C:\Program Files\FileZilla FTP Client` as the last argument to change the target folder.
 
-## What it does
+## Key Features
 
 - FTP, FTP over TLS and SFTP in one client
 - Site Manager with folders, bookmarks and per-site proxy settings
