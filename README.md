@@ -22,14 +22,6 @@ The three protocols in the title are not interchangeable, and most setup mistake
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | GPLv2 |
 
-## Download
-
-| Package | Link |
-|---|---|
-| **FileZilla 3.72.1** | [Download](https://filezilla-project.org/download.php?type=client) |
-
-Both the badge and the table point at filezilla-project.org, where the 64-bit installer for 3.72.1 leads the client list. The file itself is served from that host without an intermediary.
-
 ## Works with
 
 - Windows 11 (x64)
