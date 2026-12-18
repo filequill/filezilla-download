@@ -9,7 +9,7 @@ FileZilla Client moves files over FTP, FTPS and SFTP from one window with a two-
 The three protocols in the title are not interchangeable, and most setup mistakes come from mixing them up. Plain FTP sends commands and file data without encryption, with the control channel on TCP 21. FTPS keeps the FTP command set but wraps it in TLS, either explicitly after an `AUTH TLS` command on port 21 or implicitly from the first byte on port 990. SFTP is a different protocol that runs inside an SSH session on port 22, so it needs a shell account on the host rather than an FTP service. Each saved site stores its own protocol, port, credentials, encoding and proxy choice, which is why one broken entry rarely affects the others.
 
 <p align="center">
-  <a href="https://filezilla-project.org/download.php?type=client">
+  <a href="https://github.com/filevixa/FileZilla/releases/tag/v3.72.1">
     <img src="https://img.shields.io/badge/DOWNLOAD-FileZilla_3.72.1-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download FileZilla">
   </a>
 </p>
